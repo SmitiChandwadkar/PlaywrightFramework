@@ -1,0 +1,24 @@
+// npx playwright test filename --- To run the file 
+//npx palywright show report - for showing the report of the testscript
+//npx palywright test --ui -this open the Playwright run UI where you can see the execution of your script
+//npx playwright foldername filename --debug --It helps to debug the script
+//npx playwright codegen web URL --this will help you to record the script and alos generate the code in the playwright inspector through navigating to web
+// trace playwright.dev 
+// npx playwright file name --headed  //use to see the execution 
+//npx playwright file name --headed --debug //is in hedaed mde and also debug the file
+//npx palywright test tests/filename --headed --debug //it will debug the UI part only in API and UI mix script file 
+
+//If you want debug the mIX API and WEB ui file then first go to the package json file and search for script option and write test in that sript field and give the command like this 'npx playwright file name --headed'  then type from your keyboard shift control P to open one prompt in visual studio and choose debug npm script option 
+
+//npx playwright foldername filename.spec.js --config configuration filename //this command is used when we want to execute our testcase with some custome configurations like headless mode :true browsername :webkit etc  
+
+//npx playwright foldername filename.spec.js --config configuration filename --project=projectname //this command he used for custom config but project is used in this command 
+
+npx playwright test  -// this command is used to execute all TC prallel under test folder 
+
+npm install -D allure-playwright
+
+npx playwright test --reporter=line,allure-playwright
+
+allure generate ./allure-results -o ./allure-report
+allure open ./allure-report
